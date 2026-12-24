@@ -1,0 +1,5 @@
+.sandbox/
+node_modules/
+dist/
+package/
+.svelte-kit/

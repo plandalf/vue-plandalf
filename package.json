@@ -1,0 +1,38 @@
+{
+  "name": "vue-plandalf",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Plandalf",
+  "license": "MIT",
+  "description": "Plandalf Checkouts and Deadline timers for vue",
+  "repository": "https://github.com/plandalf/vue-plandalf",
+  "keywords": [
+    "vue",
+    "plandalf",
+    "checkout"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./package/index.d.ts",
+      "import": "./package/index.js"
+    }
+  },
+  "types": "./package/index.d.ts",
+  "files": [
+    "package",
+    "CHANGELOG.md",
+    "logo.png"
+  ],
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vue": "^3.5.0"
+  }
+}
